@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="format-detection" content="telephone=no" />
+  <title>生日星光邮局 · 致最亲爱的你</title>
+  <meta name="description" content="你有一封来自专属星光邮局的生日来信，点击蜡封点亮抽象星光生日蛋糕、拆阅来信与神秘礼物。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="🎂 生日星光邮局 · 你有一封专属星光来信" />
+  <meta property="og:description" content="点击蜡封开启，点亮只属于你的抽象星光生日蛋糕，拆阅生日祝福与神秘礼物。" />
+  <meta name="theme-color" content="#070a15" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3CradialGradient id='g' cx='50%25' cy='45%25' r='55%25'%3E%3Cstop offset='0%25' stop-color='%23fff2cf'/%3E%3Cstop offset='50%25' stop-color='%23e7b665'/%3E%3Cstop offset='100%25' stop-color='%234a1a26'/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%230c1020'/%3E%3Ccircle cx='32' cy='34' r='22' fill='url(%23g)' opacity='0.24'/%3E%3Cpath d='M32 10 L34 18 L42 20 L34 22 L32 30 L30 22 L22 20 L30 18 Z' fill='%23fff3d1'/%3E%3Crect x='20' y='32' width='24' height='8' rx='3' fill='%23f4c87a'/%3E%3Crect x='14' y='42' width='36' height='10' rx='4' fill='%23e8a48e'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- ======================================================================
+       STAGE 1: HEIRLOOM WAX-SEALED ENVELOPE OPENING
+       ====================================================================== -->
+  <section id="envelopeStage" class="envelope-stage" aria-label="拆封生日信封">
+    <div class="envelope-stage-inner">
+      <p id="envPostmark" class="env-postmark">BIRTHDAY POST · 生日专递</p>
+
+      <h1 class="env-recipient">
+        <em id="envTitlePrefix">To</em>
+        <span id="envRecipientName">妈妈</span>
+      </h1>
+
+      <button
+        id="openEnvelopeBtn"
+        class="envelope-card"
+        type="button"
+        aria-label="点击蜡封开启生日来信"
+      >
+        <span class="envelope-body" aria-hidden="true">
+          <svg class="envelope-foil-art" viewBox="0 0 420 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="12" y="12" width="396" height="236" rx="8" stroke="url(#foilGrad)" stroke-opacity="0.34" stroke-width="1" />
+            <g opacity="0.62" stroke="url(#foilGrad)" stroke-width="1.2" stroke-linecap="round">
+              <ellipse cx="210" cy="224" rx="96" ry="12" stroke-dasharray="2 5" />
+              <path d="M148 218 L152 190 Q210 202 268 190 L272 218" />
+              <path d="M168 188 L171 166 Q210 176 249 166 L252 188" />
+              <path d="M186 164 L188 148 Q210 155 232 148 L234 164" />
+              <line x1="210" y1="146" x2="210" y2="128" />
+              <line x1="196" y1="149" x2="196" y2="136" />
+              <line x1="224" y1="149" x2="224" y2="136" />
+            </g>
+            <g fill="url(#foilGrad)" opacity="0.72">
+              <circle cx="64" cy="196" r="1.8" />
+              <circle cx="88" cy="176" r="1.2" />
+              <circle cx="110" cy="212" r="1.5" />
+              <circle cx="356" cy="194" r="1.8" />
+              <circle cx="332" cy="172" r="1.3" />
+              <circle cx="308" cy="214" r="1.4" />
+              <path d="M74 154 L76 160 L82 162 L76 164 L74 170 L72 164 L66 162 L72 160 Z" />
+              <path d="M346 150 L347.6 155 L352.6 156.6 L347.6 158.2 L346 163.2 L344.4 158.2 L339.4 156.6 L344.4 155 Z" />
+            </g>
+            <defs>
+              <linearGradient id="foilGrad" x1="20" y1="120" x2="400" y2="240" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#f7dfa4" />
+                <stop offset="0.5" stop-color="#e5b869" />
+                <stop offset="1" stop-color="#f8e6ba" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+
+        <span class="envelope-lace-flap" aria-hidden="true">
+          <svg viewBox="0 0 420 156" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="lacePaper" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#fffdf8" />
+                <stop offset="100%" stop-color="#f1e8d9" />
+              </linearGradient>
+              <filter id="flapShadow" x="-5%" y="-5%" width="110%" height="125%">
+                <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#19080c" flood-opacity="0.28" />
+              </filter>
+            </defs>
+            <path
+              filter="url(#flapShadow)"
+              fill="url(#lacePaper)"
+              d="M0,0 L420,0 L420,24
+                 Q404,46 382,48 Q364,68 340,70 Q320,90 296,94 Q276,114 252,118 Q232,138 210,142
+                 Q188,138 168,118 Q144,114 124,94 Q100,90 80,70 Q56,68 38,48 Q16,46 0,24 Z"
+            />
+            <g fill="#d2bfa2" opacity="0.55">
+              <circle cx="38" cy="36" r="2.2" />
+              <circle cx="78" cy="58" r="2.2" />
+              <circle cx="122" cy="82" r="2.2" />
+              <circle cx="166" cy="106" r="2.2" />
+              <circle cx="254" cy="106" r="2.2" />
+              <circle cx="298" cy="82" r="2.2" />
+              <circle cx="342" cy="58" r="2.2" />
+              <circle cx="382" cy="36" r="2.2" />
+            </g>
+          </svg>
+        </span>
+
+        <span class="envelope-twine" aria-hidden="true"></span>
+
+        <span id="envWaxSeal" class="wax-seal" aria-hidden="true">
+          <span class="wax-seal-ring"></span>
+          <span id="envSealGlyph" class="wax-seal-glyph">寿</span>
+        </span>
+      </button>
+
+      <p id="envSubtitle" class="env-subtitle">你有一封来自专属星光邮局的生日来信</p>
+      <p id="envHint" class="env-hint">点击蜡封开启 · 建议开启声音</p>
+    </div>
+  </section>
+
+  <!-- Golden Light Bloom Transition Veil -->
+  <div id="transitionVeil" class="transition-veil" aria-hidden="true"></div>
+
+  <!-- ======================================================================
+       STAGE 2: STARRY NIGHT & 3D ABSTRACT LUMINOUS BIRTHDAY CAKE
+       ====================================================================== -->
+  <main id="celebrationStage" class="celebration-stage">
+    <canvas id="cakeCanvas" class="cake-canvas" aria-label="抽象星光粒子生日蛋糕动画"></canvas>
+    <div id="wishOrbitLayer" class="wish-orbit-layer" aria-hidden="true"></div>
+
+    <!-- Top-Right Utility Controls (Save HD Scene Poster + Motion Pause + Sound Toggle) -->
+    <nav class="top-controls" aria-label="舞台控制">
+      <button id="exportSceneBtn" class="control-pill control-pill--accent" type="button" hidden>
+        <span aria-hidden="true">✦</span>
+        <span>保存画面</span>
+      </button>
+      <button id="motionToggleBtn" class="control-pill" type="button">
+        <span id="motionIcon" aria-hidden="true">❚❚</span>
+        <span id="motionLabel">暂停星光</span>
+      </button>
+      <button id="soundToggleBtn" class="control-pill" type="button">
+        <span id="soundIcon" aria-hidden="true">♪</span>
+        <span id="soundLabel">声音开启</span>
+      </button>
+    </nav>
+
+    <!-- Editorial Title Overlay -->
+    <header id="stageHeader" class="stage-header">
+      <h1 id="stageHeadline" class="stage-headline">Happy Birthday</h1>
+      <p id="stageSubtitle" class="stage-subtitle">致 妈妈 · 愿岁月温柔，平安喜乐常伴</p>
+      <p id="cakeCue" class="cake-cue">轻触蛋糕可撒落星光，拖动可微调视角</p>
+    </header>
+
+    <!-- Bottom Circular Medallions — Center "生日来信" Prominently Highlighted! -->
+    <nav id="medallionDock" class="medallion-dock" aria-label="生日互动礼物">
+      <div class="medallion-group">
+        <!-- Left Flanking Medallion: Wish Workshop -->
+        <button id="btnOpenWishes" class="medallion-btn medallion-btn--side" type="button">
+          <span class="medallion-orb medallion-orb--wish" aria-hidden="true">
+            <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="40" cy="40" r="38" fill="url(#orbWishBg)" />
+              <path d="M40 16 L42.5 23.5 L50 26 L42.5 28.5 L40 36 L37.5 28.5 L30 26 L37.5 23.5 Z" fill="#fff3cf" />
+              <rect x="26" y="40" width="28" height="9" rx="4" fill="#f6cc84" fill-opacity="0.88" />
+              <rect x="20" y="51" width="40" height="11" rx="5" fill="#e9a697" fill-opacity="0.86" />
+              <circle cx="22" cy="24" r="1.8" fill="#fff1cc" />
+              <circle cx="58" cy="28" r="1.6" fill="#ffd9a0" />
+              <defs>
+                <radialGradient id="orbWishBg" cx="50%" cy="38%" r="60%">
+                  <stop offset="0%" stop-color="#4e2636" />
+                  <stop offset="100%" stop-color="#191124" />
+                </radialGradient>
+              </defs>
+            </svg>
+            <span id="badgeWishes" class="medallion-dot" aria-hidden="true"></span>
+          </span>
+          <span class="medallion-title">许愿工坊</span>
+          <span class="medallion-desc">点亮蛋糕星愿</span>
+        </button>
+
+        <!-- CENTER HERO FEATURED MEDALLION: Birthday Letter -->
+        <button id="btnOpenLetter" class="medallion-btn medallion-btn--featured" type="button">
+          <span id="letterSpotlightPill" class="medallion-spotlight-pill" aria-hidden="true">
+            有一封专属来信 · 点击拆阅 ✦
+          </span>
+          <span class="medallion-featured-wrap" aria-hidden="true">
+            <span class="medallion-aura"></span>
+            <span class="medallion-orbit-ring"></span>
+            <span class="medallion-orb medallion-orb--featured">
+              <svg viewBox="0 0 88 88" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="44" cy="44" r="42" fill="url(#orbLetterHeroBg)" />
+                <circle cx="44" cy="44" r="36" stroke="#fae0a4" stroke-opacity="0.28" stroke-dasharray="2 4" />
+                <rect x="19" y="27" width="50" height="34" rx="5.5" fill="#fdf6e7" stroke="#deb46e" stroke-width="1.8" />
+                <path d="M20.5 29.5 L44 47.5 L67.5 29.5" stroke="#c6954f" stroke-width="1.8" fill="none" />
+                <circle cx="44" cy="46.5" r="7.5" fill="#b42938" stroke="#fce6b8" stroke-width="1.4" />
+                <path d="M44 12 L45.6 16.4 L50 18 L45.6 19.6 L44 24 L42.4 19.6 L38 18 L42.4 16.4 Z" fill="#fff5d6" />
+                <circle cx="24" cy="19" r="1.6" fill="#fff1cc" />
+                <circle cx="65" cy="21" r="1.8" fill="#f9d896" />
+                <defs>
+                  <radialGradient id="orbLetterHeroBg" cx="50%" cy="32%" r="68%">
+                    <stop offset="0%" stop-color="#6e3238" />
+                    <stop offset="60%" stop-color="#3c1824" />
+                    <stop offset="100%" stop-color="#190e1c" />
+                  </radialGradient>
+                </defs>
+              </svg>
+              <span id="badgeLetter" class="medallion-dot medallion-dot--featured" aria-hidden="true">!</span>
+            </span>
+          </span>
+          <span class="medallion-title medallion-title--featured">生日来信</span>
+          <span class="medallion-desc medallion-desc--featured">拆阅专属祝福</span>
+        </button>
+
+        <!-- Right Flanking Medallion: Mystery Gift -->
+        <button id="btnOpenGift" class="medallion-btn medallion-btn--side" type="button">
+          <span class="medallion-orb medallion-orb--gift" aria-hidden="true">
+            <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="40" cy="40" r="38" fill="url(#orbGiftBg)" />
+              <rect x="21" y="34" width="38" height="24" rx="4" fill="#632539" stroke="#f0c87c" stroke-width="1.5" />
+              <rect x="18" y="27" width="44" height="9" rx="3" fill="#7c2e45" stroke="#f5d593" stroke-width="1.5" />
+              <line x1="40" y1="27" x2="40" y2="58" stroke="#fae0a4" stroke-width="3" />
+              <path d="M40 27 C34 19 25 20 27 25 C28 28 35 27 40 27 Z" fill="#f7d38c" />
+              <path d="M40 27 C46 19 55 20 53 25 C52 28 45 27 40 27 Z" fill="#f7d38c" />
+              <circle cx="40" cy="27" r="2.8" fill="#fff4d4" />
+              <path d="M58 17 L59.2 20.3 L62.5 21.5 L59.2 22.7 L58 26 L56.8 22.7 L53.5 21.5 L56.8 20.3 Z" fill="#fff2cf" />
+              <circle cx="22" cy="20" r="1.4" fill="#ffd9a0" />
+              <defs>
+                <radialGradient id="orbGiftBg" cx="50%" cy="36%" r="64%">
+                  <stop offset="0%" stop-color="#3e213e" />
+                  <stop offset="100%" stop-color="#141122" />
+                </radialGradient>
+              </defs>
+            </svg>
+            <span id="badgeGift" class="medallion-dot" aria-hidden="true"></span>
+          </span>
+          <span id="giftMedallionTitle" class="medallion-title">神秘礼物</span>
+          <span id="giftMedallionDesc" class="medallion-desc">拆开专属惊喜</span>
+        </button>
+      </div>
+    </nav>
+  </main>
+
+  <!-- ======================================================================
+       DIALOG 1: WISH WORKSHOP
+       ====================================================================== -->
+  <dialog id="wishDialog" class="luxury-dialog luxury-dialog--dark" closedby="any" aria-labelledby="wishDialogTitle">
+    <div class="modal-shell modal-shell--dark">
+      <button class="modal-close-icon" type="button" data-close-dialog="wishDialog" aria-label="关闭许愿工坊">✕</button>
+
+      <div class="workshop-banner" aria-hidden="true">
+        <svg viewBox="0 0 460 156" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="460" height="156" fill="url(#wishBannerGrad)" />
+          <circle cx="230" cy="94" r="82" fill="url(#wishBannerGlow)" />
+          <g opacity="0.82">
+            <rect x="64" y="34" width="18" height="24" rx="8" fill="#f7c87e" fill-opacity="0.34" stroke="#fae0a8" stroke-width="1" />
+            <rect x="114" y="58" width="14" height="19" rx="6" fill="#f4aba0" fill-opacity="0.32" stroke="#f9d0c6" stroke-width="1" />
+            <rect x="372" y="38" width="18" height="24" rx="8" fill="#f7c87e" fill-opacity="0.34" stroke="#fae0a8" stroke-width="1" />
+            <rect x="328" y="64" width="14" height="19" rx="6" fill="#f4aba0" fill-opacity="0.32" stroke="#f9d0c6" stroke-width="1" />
+          </g>
+          <g stroke="#fae1a8" stroke-width="1.3" stroke-linecap="round">
+            <ellipse cx="230" cy="134" rx="84" ry="10" stroke-opacity="0.45" stroke-dasharray="2 5" />
+            <path d="M174 128 L178 104 Q230 114 282 104 L286 128" fill="#f5c378" fill-opacity="0.16" />
+            <path d="M192 102 L195 82 Q230 90 265 82 L268 102" fill="#f4a89e" fill-opacity="0.18" />
+            <path d="M208 80 L210 66 Q230 72 250 66 L252 80" fill="#fce4ae" fill-opacity="0.20" />
+            <line x1="230" y1="64" x2="230" y2="42" stroke="#fff6db" stroke-width="1.8" />
+            <line x1="216" y1="67" x2="216" y2="51" stroke="#fce2a8" stroke-width="1.4" />
+            <line x1="244" y1="67" x2="244" y2="51" stroke="#fce2a8" stroke-width="1.4" />
+          </g>
+          <path d="M230 22 L233 32 L243 35 L233 38 L230 48 L227 38 L217 35 L227 32 Z" fill="#fff7df" />
+          <defs>
+            <linearGradient id="wishBannerGrad" x1="0" y1="0" x2="460" y2="156" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#191228" />
+              <stop offset="0.5" stop-color="#2c172b" />
+              <stop offset="1" stop-color="#141324" />
+            </linearGradient>
+            <radialGradient id="wishBannerGlow" cx="50%" cy="50%" r="50%">
+              <stop stop-color="#f7c982" stop-opacity="0.34" />
+              <stop offset="1" stop-color="#f7c982" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+        </svg>
+      </div>
+
+      <div class="modal-body-dark">
+        <p id="wishBadge" class="modal-kicker">GIFT 1 / 3</p>
+        <h1 id="wishDialogTitle" class="modal-title-dark">许愿工坊</h1>
+        <p id="wishDesc" class="modal-desc-dark">写下你的生日愿望，挂在星光蛋糕旁。点亮烛光之际，星辰会替你认真聆听。</p>
+
+        <form id="wishForm" class="wish-form" novalidate>
+          <label for="wishInput" class="sr-only">输入生日愿望</label>
+          <div class="input-frame">
+            <input
+              id="wishInput"
+              class="dark-input"
+              type="text"
+              maxlength="40"
+              autocomplete="off"
+              placeholder="写下一个今年的小心愿……"
+              autofocus
+            />
+            <span id="wishCharCount" class="char-counter" aria-live="polite">0 / 40</span>
+          </div>
+
+          <div id="wishSuggestions" class="chip-row" aria-label="快速灵感愿望"></div>
+
+          <button class="gold-primary-btn" type="submit">
+            <span>点亮并挂上蛋糕 ✦</span>
+          </button>
+        </form>
+
+        <section class="lit-wishes-section" aria-label="蛋糕上已点亮的星愿">
+          <h2 id="litWishesHeading" class="lit-wishes-heading">蛋糕上已点亮 3 个星愿</h2>
+          <ul id="litWishesList" class="lit-wishes-list"></ul>
+        </section>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ======================================================================
+       DIALOG 2: BIRTHDAY LETTER STATIONERY
+       ====================================================================== -->
+  <dialog id="letterDialog" class="luxury-dialog luxury-dialog--paper" closedby="any" aria-labelledby="letterSalutation">
+    <article class="stationery-card">
+      <button class="modal-close-icon modal-close-icon--paper" type="button" data-close-dialog="letterDialog" aria-label="关闭生日来信">✕</button>
+
+      <div id="letterTopSeal" class="stationery-seal" aria-hidden="true">
+        <span class="wax-seal-ring"></span>
+        <span id="letterSealGlyph" class="wax-seal-glyph">寿</span>
+      </div>
+
+      <p id="letterHeaderTag" class="stationery-kicker">BIRTHDAY POST · 生日特快</p>
+
+      <div id="letterScrollArea" class="stationery-content" title="点击信纸可立即显示全文">
+        <h1 id="letterSalutation" class="stationery-salutation">亲爱的妈妈：</h1>
+        <div id="letterBody" class="stationery-paragraphs"></div>
+
+        <footer id="letterFooter" class="stationery-signature">
+          <p id="letterWithLove" class="signature-en">With Love,</p>
+          <p id="letterSenderSign" class="signature-name">—— 永远爱你的孩子</p>
+          <p id="letterDate" class="signature-date"></p>
+        </footer>
+      </div>
+
+      <div class="stationery-actions">
+        <button id="btnLetterGoGift" class="paper-secondary-btn" type="button">去拆开神秘礼物 ✦</button>
+        <button id="btnLetterTreasure" class="paper-primary-btn" type="button">珍藏这份祝福</button>
+      </div>
+    </article>
+  </dialog>
+
+  <!-- ======================================================================
+       DIALOG 3: MYSTERY GIFT (Custom Abstract Artwork Reveal)
+       ====================================================================== -->
+  <dialog id="giftDialog" class="luxury-dialog luxury-dialog--gift" closedby="any" aria-labelledby="giftDialogTitle">
+    <div class="modal-shell modal-shell--dark modal-shell--gift">
+      <button class="modal-close-icon" type="button" data-close-dialog="giftDialog" aria-label="关闭神秘礼物">✕</button>
+
+      <div class="modal-body-dark">
+        <p id="giftModalBadge" class="modal-kicker">GIFT 3 / 3 · MYSTERY GIFT</p>
+        <h1 id="giftDialogTitle" class="modal-title-dark">一份为你亲手设计的神秘礼物</h1>
+        <p id="giftModalSubtitle" class="modal-desc-dark">准备好了吗？这是一张专为今天准备的抽象大作！</p>
+
+        <div id="giftStage" class="gift-stage">
+          <button
+            id="btnUnwrapGift"
+            class="gift-curtain"
+            type="button"
+            aria-label="点击拆开神秘礼物"
+          >
+            <span class="gift-curtain-ribbon-v" aria-hidden="true"></span>
+            <span class="gift-curtain-ribbon-h" aria-hidden="true"></span>
+            <span class="gift-curtain-core" aria-hidden="true">
+              <span class="gift-curtain-crest">
+                <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="40" cy="40" r="36" fill="url(#giftCrestBg)" stroke="#f5d593" stroke-width="1.5" />
+                  <path d="M40 16 L43.5 31 L58 34.5 L43.5 38 L40 53 L36.5 38 L22 34.5 L36.5 31 Z" fill="#fff4d4" />
+                  <circle cx="24" cy="54" r="2" fill="#f7d38c" />
+                  <circle cx="56" cy="24" r="2" fill="#f7d38c" />
+                  <defs>
+                    <radialGradient id="giftCrestBg" cx="35%" cy="30%" r="70%">
+                      <stop offset="0%" stop-color="#9e3852" />
+                      <stop offset="65%" stop-color="#531a29" />
+                      <stop offset="100%" stop-color="#2a0d16" />
+                    </radialGradient>
+                  </defs>
+                </svg>
+              </span>
+              <span id="giftCurtainTitle" class="gift-curtain-title">神秘礼物已就绪</span>
+              <span id="giftCurtainBtnText" class="gift-curtain-cta">点击拆开神秘礼物 ✦</span>
+            </span>
+          </button>
+
+          <figure id="giftArtworkFrame" class="gift-artwork-frame">
+            <button id="btnZoomGift" class="gift-image-trigger" type="button" aria-label="点击放大查看完整神秘礼物图片">
+              <img id="giftImage" class="gift-artwork-img" alt="亲手设计的抽象神秘生日礼物图片" />
+              <span class="gift-zoom-hint" aria-hidden="true">点击放大查看</span>
+            </button>
+            <div id="giftFallbackError" class="gift-error-box" hidden>
+              <p>暂时未能加载图片，请确认 <code>config.js</code> 中的 <code>mysteryGift.imageUrl</code> 与 <code>images/</code> 文件名一致。</p>
+            </div>
+          </figure>
+        </div>
+
+        <p id="giftCaption" class="gift-caption" hidden></p>
+
+        <div id="giftActions" class="gift-actions" hidden>
+          <button id="btnGiftZoomAction" class="ghost-gold-btn" type="button">放大细看原图</button>
+          <button id="btnGiftCloseAction" class="gold-primary-btn" type="button">收下这份惊喜</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ======================================================================
+       DIALOG 4: FULLSCREEN ARTWORK LIGHTBOX
+       ====================================================================== -->
+  <dialog id="giftLightboxDialog" class="luxury-dialog luxury-dialog--lightbox" closedby="any" aria-label="放大查看神秘礼物原图">
+    <div class="lightbox-shell">
+      <button class="modal-close-icon" type="button" data-close-dialog="giftLightboxDialog" aria-label="关闭放大预览">✕</button>
+      <img id="giftLightboxImg" class="lightbox-img" alt="放大的神秘礼物画作" />
+    </div>
+  </dialog>
+
+  <!-- ======================================================================
+       DIALOG 5: EXPORT MAIN CAKE SCENE POSTER (.png — Huawei / WeChat Ready!)
+       ====================================================================== -->
+  <dialog id="captureDialog" class="luxury-dialog luxury-dialog--dark" closedby="any" aria-labelledby="captureDialogTitle">
+    <div class="modal-shell modal-shell--dark modal-shell--capture">
+      <button class="modal-close-icon" type="button" data-close-dialog="captureDialog" aria-label="关闭星光画面导出">✕</button>
+      <div class="modal-body-dark">
+        <p class="modal-kicker">STARLIGHT KEEPSAKE · 珍藏星光画面</p>
+        <h1 id="captureDialogTitle" class="modal-title-dark">高清星光蛋糕纪念图</h1>
+        <p class="modal-desc-dark">
+          已将此刻的 3D 星光生日蛋糕、夜空烟火与点亮星愿合成为高清海报。手机端（华为浏览器／微信）可直接<strong>长按下方图片保存</strong>到相册，也可点击按钮下载原图。
+        </p>
+
+        <div class="capture-ratio-bar" role="group" aria-label="选择导出比例">
+          <button id="btnRatioPortrait" class="ratio-chip" type="button" aria-pressed="true">竖版壁纸 (9:16)</button>
+          <button id="btnRatioLandscape" class="ratio-chip" type="button" aria-pressed="false">横版纪念图 (16:10)</button>
+        </div>
+
+        <div class="capture-preview-frame">
+          <img id="capturePreviewImg" class="capture-preview-img" alt="抽象星光生日蛋糕高清纪念图" />
+        </div>
+
+        <div class="gift-actions">
+          <button id="btnShareCapture" class="ghost-gold-btn" type="button" hidden>调用系统分享</button>
+          <button id="btnDownloadCapture" class="gold-primary-btn" type="button">下载高清纪念图 (.png)</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Accessible Live Status Toast -->
+  <div id="toastBanner" class="toast-banner" role="status" aria-live="polite" hidden></div>
+
+  <!-- Scripts (100% self-hosted relative paths — works on GitHub Pages, Huawei Browser, WeChat & local file://) -->
+  <script src="./config.js"></script>
+  <script src="./vendor/Tone.js"></script>
+  <script src="./src/audio.js"></script>
+  <script src="./src/cake-scene.js"></script>
+  <script src="./src/app.js"></script>
+</body>
+</html>
