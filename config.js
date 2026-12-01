@@ -18,7 +18,7 @@ window.BIRTHDAY_CONFIG = {
   },
 
   sender: {
-    signature: '永远爱你的孩子',  // 生日信件结尾落款
+    signature: '俞帆',  // 生日信件结尾落款
     withLove: 'With Love,',      // 落款上方英文小标
     date: '2026 年 生日快乐',     // 生日信件落款日期（留空 "" 则自动显示当天日期）
   },
